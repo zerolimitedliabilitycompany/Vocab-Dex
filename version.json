@@ -5,6 +5,6 @@
     "android": "https://github.com/zerolimitedliabilitycompany/Vocab-Dex/releases/download/v3.0.1/Vocab-Dex.apk",
     "windows": "https://github.com/zerolimitedliabilitycompany/Vocab-Dex/releases/download/v3.0.1/Vocab-Dex.exe",
     "macos": "https://github.com/zerolimitedliabilitycompany/Vocab-Dex/releases/download/v3.0.1/Vocab-Dex.dmg",
-    "linux": "https://github.com/zerolimitedliabilitycompany/Vocab-Dex/releases/download/v3.0.0/Vocab-Dex.deb"
+    "linux": "https://github.com/zerolimitedliabilitycompany/Vocab-Dex/releases/download/v3.0.0/Vocab-Dex.AppImage"
   }
 }
